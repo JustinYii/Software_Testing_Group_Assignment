@@ -187,5 +187,3 @@ This project is an academic assignment focused on demonstrating proper software 
 
 ---
 
-**Last Updated:** July 2026  
-**Status:** Complete
