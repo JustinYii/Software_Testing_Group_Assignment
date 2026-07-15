@@ -1,0 +1,30 @@
+alor gajah,2.50
+ayer keroh,5.00
+bandar hilir,5.00
+batu berendam,3.50
+bemban,4.00
+jasin,4.00
+kuala linggi,3.00
+masjid tanah,2.50
+melaka tengah,5.00
+lubok china,3.00
+ALOR GAJAH,2.50
+AYER KEROH,5.00
+BANDAR HILIR,5.00
+BATU BERENDAM,3.50
+BEMBAN,4.00
+JASIN,4.00
+KUALA LINGGI,3.00
+MASJID TANAH,2.50
+MELAKA TENGAH,5.00
+LUBOK CHINA,3.00
+ alor gajah,2.50
+ayer keroh ,5.00
+  bandar hilir  ,5.00
+	batu berendam,3.50
+bemban	,4.00
+ Jasin,4.00
+KUALA LINGGI ,3.00
+	 Masjid Tanah 	,2.50
+  melaka tengah 	,5.00
+    lubok china,3.00

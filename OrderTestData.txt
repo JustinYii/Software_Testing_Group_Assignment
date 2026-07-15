@@ -1,0 +1,20 @@
+true,49.99,alor gajah,55.49
+true,49.99,ayer keroh,57.99
+true,49.99,batu berendam,56.49
+true,49.99,bemban,56.99
+true,49.99,kuala linggi,55.99
+true,50.00,alor gajah,52.50
+true,50.00,ayer keroh,55.00
+true,50.00,batu berendam,53.50
+true,50.00,bemban,54.00
+true,50.00,kuala linggi,53.00
+false,49.99,alor gajah,55.49
+false,49.99,ayer keroh,57.99
+false,49.99,batu berendam,56.49
+false,49.99,bemban,56.99
+false,49.99,kuala linggi,55.99
+false,50.00,alor gajah,52.50
+false,50.00,ayer keroh,55.00
+false,50.00,batu berendam,53.50
+false,50.00,bemban,54.00
+false,50.00,kuala linggi,53.00

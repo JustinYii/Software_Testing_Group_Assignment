@@ -1,0 +1,4 @@
+1,Wireless Mouse,Electronics,45.0,50.0,true,true,42.75
+2,Notebook (A4 100pages),Stationery,8.0,10.0,false,true,8.00
+1,Wireless Mouse,Electronics,45.0,50.0,true,false,47.50
+2,Notebook (A4 100pages),Stationery,8.0,10.0,false,false,10.00
