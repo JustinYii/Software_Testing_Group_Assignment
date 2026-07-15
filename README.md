@@ -5,7 +5,11 @@ This project applies structured software testing techniques — Test Planning, T
 
 Team Members
 
-NameStudent IDEric Gan Wei Hong2400219Kau Yong Jun2205053Chong Wei Xu2500549Justin Yii Zhu Yong2303545Charles Tiong Jung Zhi2305101
+Eric Gan Wei Hong2400219
+Kau Yong Jun2205053
+Chong Wei Xu2500549
+Justin Yii Zhu Yong2303545
+Charles Tiong Jung Zhi2305101
 
 Project Overview
 
